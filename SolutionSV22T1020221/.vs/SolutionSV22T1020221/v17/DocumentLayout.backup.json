@@ -1,0 +1,662 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FAD90A07-B6E9-489A-AF12-032268E70D17}|SolutionSV22T1020221.Shop\\SolutionSV22T1020221.Shop.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.shop\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FAD90A07-B6E9-489A-AF12-032268E70D17}|SolutionSV22T1020221.Shop\\SolutionSV22T1020221.Shop.csproj|solutionrelative:solutionsv22t1020221.shop\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAD90A07-B6E9-489A-AF12-032268E70D17}|SolutionSV22T1020221.Shop\\SolutionSV22T1020221.Shop.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.shop\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAD90A07-B6E9-489A-AF12-032268E70D17}|SolutionSV22T1020221.Shop\\SolutionSV22T1020221.Shop.csproj|solutionrelative:solutionsv22t1020221.shop\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAD90A07-B6E9-489A-AF12-032268E70D17}|SolutionSV22T1020221.Shop\\SolutionSV22T1020221.Shop.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.shop\\appcodes\\sessionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAD90A07-B6E9-489A-AF12-032268E70D17}|SolutionSV22T1020221.Shop\\SolutionSV22T1020221.Shop.csproj|solutionrelative:solutionsv22t1020221.shop\\appcodes\\sessionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA7894ED-27A8-438D-8690-C2AF8577FA0B}|SV22T1020221.DataLayer\\SV22T1020221.DataLayer.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\sv22t1020221.datalayer\\sqlsever\\useraccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA7894ED-27A8-438D-8690-C2AF8577FA0B}|SV22T1020221.DataLayer\\SV22T1020221.DataLayer.csproj|solutionrelative:sv22t1020221.datalayer\\sqlsever\\useraccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.admin\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|solutionrelative:solutionsv22t1020221.admin\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.admin\\views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|solutionrelative:solutionsv22t1020221.admin\\views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.admin\\appcodes\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|solutionrelative:solutionsv22t1020221.admin\\appcodes\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.admin\\appcodes\\websecuritymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|solutionrelative:solutionsv22t1020221.admin\\appcodes\\websecuritymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.admin\\appcodes\\selectlisthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|solutionrelative:solutionsv22t1020221.admin\\appcodes\\selectlisthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CB29EC9-24CE-4521-A7DD-C7FAB0E79DB2}|SV22T1020221.BusinessLayer\\SV22T1020221.BusinessLayer.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\sv22t1020221.businesslayer\\partnerdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CB29EC9-24CE-4521-A7DD-C7FAB0E79DB2}|SV22T1020221.BusinessLayer\\SV22T1020221.BusinessLayer.csproj|solutionrelative:sv22t1020221.businesslayer\\partnerdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CB29EC9-24CE-4521-A7DD-C7FAB0E79DB2}|SV22T1020221.BusinessLayer\\SV22T1020221.BusinessLayer.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\sv22t1020221.businesslayer\\hrdataservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CB29EC9-24CE-4521-A7DD-C7FAB0E79DB2}|SV22T1020221.BusinessLayer\\SV22T1020221.BusinessLayer.csproj|solutionrelative:sv22t1020221.businesslayer\\hrdataservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CB29EC9-24CE-4521-A7DD-C7FAB0E79DB2}|SV22T1020221.BusinessLayer\\SV22T1020221.BusinessLayer.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\sv22t1020221.businesslayer\\catalogdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CB29EC9-24CE-4521-A7DD-C7FAB0E79DB2}|SV22T1020221.BusinessLayer\\SV22T1020221.BusinessLayer.csproj|solutionrelative:sv22t1020221.businesslayer\\catalogdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CB29EC9-24CE-4521-A7DD-C7FAB0E79DB2}|SV22T1020221.BusinessLayer\\SV22T1020221.BusinessLayer.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\sv22t1020221.businesslayer\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CB29EC9-24CE-4521-A7DD-C7FAB0E79DB2}|SV22T1020221.BusinessLayer\\SV22T1020221.BusinessLayer.csproj|solutionrelative:sv22t1020221.businesslayer\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CB29EC9-24CE-4521-A7DD-C7FAB0E79DB2}|SV22T1020221.BusinessLayer\\SV22T1020221.BusinessLayer.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\sv22t1020221.businesslayer\\saledataservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CB29EC9-24CE-4521-A7DD-C7FAB0E79DB2}|SV22T1020221.BusinessLayer\\SV22T1020221.BusinessLayer.csproj|solutionrelative:sv22t1020221.businesslayer\\saledataservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CB29EC9-24CE-4521-A7DD-C7FAB0E79DB2}|SV22T1020221.BusinessLayer\\SV22T1020221.BusinessLayer.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\sv22t1020221.businesslayer\\dictionarydataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CB29EC9-24CE-4521-A7DD-C7FAB0E79DB2}|SV22T1020221.BusinessLayer\\SV22T1020221.BusinessLayer.csproj|solutionrelative:sv22t1020221.businesslayer\\dictionarydataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BFB2D34-F08C-480B-92BB-72EE2D860255}|Shop_SolutionSV22T1020221.Model\\Shop_SolutionSV22T1020221.Model.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\shop_solutionsv22t1020221.model\\account\\changepasswordvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BFB2D34-F08C-480B-92BB-72EE2D860255}|Shop_SolutionSV22T1020221.Model\\Shop_SolutionSV22T1020221.Model.csproj|solutionrelative:shop_solutionsv22t1020221.model\\account\\changepasswordvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.admin\\views\\shared\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|solutionrelative:solutionsv22t1020221.admin\\views\\shared\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAD90A07-B6E9-489A-AF12-032268E70D17}|SolutionSV22T1020221.Shop\\SolutionSV22T1020221.Shop.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.shop\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FAD90A07-B6E9-489A-AF12-032268E70D17}|SolutionSV22T1020221.Shop\\SolutionSV22T1020221.Shop.csproj|solutionrelative:solutionsv22t1020221.shop\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAD90A07-B6E9-489A-AF12-032268E70D17}|SolutionSV22T1020221.Shop\\SolutionSV22T1020221.Shop.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.shop\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAD90A07-B6E9-489A-AF12-032268E70D17}|SolutionSV22T1020221.Shop\\SolutionSV22T1020221.Shop.csproj|solutionrelative:solutionsv22t1020221.shop\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B89E3E39-3F25-45F4-A131-049B7E51BDE8}|Shop_SolutionSV22T1020221.BusinessLayer\\Shop_SolutionSV22T1020221.BusinessLayer.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\shop_solutionsv22t1020221.businesslayer\\orderservice.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B89E3E39-3F25-45F4-A131-049B7E51BDE8}|Shop_SolutionSV22T1020221.BusinessLayer\\Shop_SolutionSV22T1020221.BusinessLayer.csproj|solutionrelative:shop_solutionsv22t1020221.businesslayer\\orderservice.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BFB2D34-F08C-480B-92BB-72EE2D860255}|Shop_SolutionSV22T1020221.Model\\Shop_SolutionSV22T1020221.Model.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\shop_solutionsv22t1020221.model\\sales\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BFB2D34-F08C-480B-92BB-72EE2D860255}|Shop_SolutionSV22T1020221.Model\\Shop_SolutionSV22T1020221.Model.csproj|solutionrelative:shop_solutionsv22t1020221.model\\sales\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAD90A07-B6E9-489A-AF12-032268E70D17}|SolutionSV22T1020221.Shop\\SolutionSV22T1020221.Shop.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.shop\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FAD90A07-B6E9-489A-AF12-032268E70D17}|SolutionSV22T1020221.Shop\\SolutionSV22T1020221.Shop.csproj|solutionrelative:solutionsv22t1020221.shop\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAD90A07-B6E9-489A-AF12-032268E70D17}|SolutionSV22T1020221.Shop\\SolutionSV22T1020221.Shop.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.shop\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FAD90A07-B6E9-489A-AF12-032268E70D17}|SolutionSV22T1020221.Shop\\SolutionSV22T1020221.Shop.csproj|solutionrelative:solutionsv22t1020221.shop\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAD90A07-B6E9-489A-AF12-032268E70D17}|SolutionSV22T1020221.Shop\\SolutionSV22T1020221.Shop.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.shop\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FAD90A07-B6E9-489A-AF12-032268E70D17}|SolutionSV22T1020221.Shop\\SolutionSV22T1020221.Shop.csproj|solutionrelative:solutionsv22t1020221.shop\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAD90A07-B6E9-489A-AF12-032268E70D17}|SolutionSV22T1020221.Shop\\SolutionSV22T1020221.Shop.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.shop\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FAD90A07-B6E9-489A-AF12-032268E70D17}|SolutionSV22T1020221.Shop\\SolutionSV22T1020221.Shop.csproj|solutionrelative:solutionsv22t1020221.shop\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAD90A07-B6E9-489A-AF12-032268E70D17}|SolutionSV22T1020221.Shop\\SolutionSV22T1020221.Shop.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.shop\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FAD90A07-B6E9-489A-AF12-032268E70D17}|SolutionSV22T1020221.Shop\\SolutionSV22T1020221.Shop.csproj|solutionrelative:solutionsv22t1020221.shop\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.admin\\views\\product\\editphoto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|solutionrelative:solutionsv22t1020221.admin\\views\\product\\editphoto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.admin\\views\\product\\editattribute.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|solutionrelative:solutionsv22t1020221.admin\\views\\product\\editattribute.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.admin\\views\\product\\listphotos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|solutionrelative:solutionsv22t1020221.admin\\views\\product\\listphotos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.admin\\views\\product\\listattributes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|solutionrelative:solutionsv22t1020221.admin\\views\\product\\listattributes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.admin\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|solutionrelative:solutionsv22t1020221.admin\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|solutionrelative:solutionsv22t1020221.admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|solutionrelative:solutionsv22t1020221.admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA7894ED-27A8-438D-8690-C2AF8577FA0B}|SV22T1020221.DataLayer\\SV22T1020221.DataLayer.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\sv22t1020221.datalayer\\sqlsever\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA7894ED-27A8-438D-8690-C2AF8577FA0B}|SV22T1020221.DataLayer\\SV22T1020221.DataLayer.csproj|solutionrelative:sv22t1020221.datalayer\\sqlsever\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AEFE09-CB67-42DC-B7F7-A03FC448B777}|SolutionSV22T1020221.Model\\SolutionSV22T1020221.Model.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.model\\catalog\\productphoto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AEFE09-CB67-42DC-B7F7-A03FC448B777}|SolutionSV22T1020221.Model\\SolutionSV22T1020221.Model.csproj|solutionrelative:solutionsv22t1020221.model\\catalog\\productphoto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\solutionsv22t1020221.admin\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7DB459A-8576-4D93-A9BB-7308F0D550EC}|SolutionSV22T1020221.Admin\\SolutionSV22T1020221.Admin.csproj|solutionrelative:solutionsv22t1020221.admin\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE35A435-741C-4078-84F0-7470B537EB02}|Shop_SolutionSV22T1020221.DataLayer\\Shop_SolutionSV22T1020221.DataLayer.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\shop_solutionsv22t1020221.datalayer\\sql\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE35A435-741C-4078-84F0-7470B537EB02}|Shop_SolutionSV22T1020221.DataLayer\\Shop_SolutionSV22T1020221.DataLayer.csproj|solutionrelative:shop_solutionsv22t1020221.datalayer\\sql\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA7894ED-27A8-438D-8690-C2AF8577FA0B}|SV22T1020221.DataLayer\\SV22T1020221.DataLayer.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\sv22t1020221.datalayer\\sqlsever\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA7894ED-27A8-438D-8690-C2AF8577FA0B}|SV22T1020221.DataLayer\\SV22T1020221.DataLayer.csproj|solutionrelative:sv22t1020221.datalayer\\sqlsever\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA7894ED-27A8-438D-8690-C2AF8577FA0B}|SV22T1020221.DataLayer\\SV22T1020221.DataLayer.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\sv22t1020221.datalayer\\sqlsever\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA7894ED-27A8-438D-8690-C2AF8577FA0B}|SV22T1020221.DataLayer\\SV22T1020221.DataLayer.csproj|solutionrelative:sv22t1020221.datalayer\\sqlsever\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA7894ED-27A8-438D-8690-C2AF8577FA0B}|SV22T1020221.DataLayer\\SV22T1020221.DataLayer.csproj|e:\\vs_2022_code\\solutionsv22t1020221\\sv22t1020221.datalayer\\sqlsever\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA7894ED-27A8-438D-8690-C2AF8577FA0B}|SV22T1020221.DataLayer\\SV22T1020221.DataLayer.csproj|solutionrelative:sv22t1020221.datalayer\\sqlsever\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Shop\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Shop\\Controllers\\CartController.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Shop\\Controllers\\CartController.cs",
+              "RelativeToolTip": "SolutionSV22T1020221.Shop\\Controllers\\CartController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAcwDEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T09:34:43.835Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SessionExtension.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Shop\\AppCodes\\SessionExtension.cs",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Shop\\AppCodes\\SessionExtension.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Shop\\AppCodes\\SessionExtension.cs",
+              "RelativeToolTip": "SolutionSV22T1020221.Shop\\AppCodes\\SessionExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T11:08:23.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Shop\\Views\\Product\\Details.cshtml",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Shop\\Views\\Product\\Details.cshtml",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Shop\\Views\\Product\\Details.cshtml",
+              "RelativeToolTip": "SolutionSV22T1020221.Shop\\Views\\Product\\Details.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAcwDIAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T11:07:11.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationContext.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\AppCodes\\ApplicationContext.cs",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Admin\\AppCodes\\ApplicationContext.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\AppCodes\\ApplicationContext.cs",
+              "RelativeToolTip": "SolutionSV22T1020221.Admin\\AppCodes\\ApplicationContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T10:55:32.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SelectListHelper.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\AppCodes\\SelectListHelper.cs",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Admin\\AppCodes\\SelectListHelper.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\AppCodes\\SelectListHelper.cs",
+              "RelativeToolTip": "SolutionSV22T1020221.Admin\\AppCodes\\SelectListHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T10:55:29.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SV22T1020221.BusinessLayer\\Configuration.cs",
+              "RelativeDocumentMoniker": "SV22T1020221.BusinessLayer\\Configuration.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SV22T1020221.BusinessLayer\\Configuration.cs",
+              "RelativeToolTip": "SV22T1020221.BusinessLayer\\Configuration.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T10:54:58.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SaleDataServices.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SV22T1020221.BusinessLayer\\SaleDataServices.cs",
+              "RelativeDocumentMoniker": "SV22T1020221.BusinessLayer\\SaleDataServices.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SV22T1020221.BusinessLayer\\SaleDataServices.cs",
+              "RelativeToolTip": "SV22T1020221.BusinessLayer\\SaleDataServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T10:54:48.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PartnerDataService.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SV22T1020221.BusinessLayer\\PartnerDataService.cs",
+              "RelativeDocumentMoniker": "SV22T1020221.BusinessLayer\\PartnerDataService.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SV22T1020221.BusinessLayer\\PartnerDataService.cs",
+              "RelativeToolTip": "SV22T1020221.BusinessLayer\\PartnerDataService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T10:54:45.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DictionaryDataService.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SV22T1020221.BusinessLayer\\DictionaryDataService.cs",
+              "RelativeDocumentMoniker": "SV22T1020221.BusinessLayer\\DictionaryDataService.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SV22T1020221.BusinessLayer\\DictionaryDataService.cs",
+              "RelativeToolTip": "SV22T1020221.BusinessLayer\\DictionaryDataService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T10:54:36.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HRDataServices.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SV22T1020221.BusinessLayer\\HRDataServices.cs",
+              "RelativeDocumentMoniker": "SV22T1020221.BusinessLayer\\HRDataServices.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SV22T1020221.BusinessLayer\\HRDataServices.cs",
+              "RelativeToolTip": "SV22T1020221.BusinessLayer\\HRDataServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T10:54:29.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserAccountRepository.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SV22T1020221.DataLayer\\SQLSever\\UserAccountRepository.cs",
+              "RelativeDocumentMoniker": "SV22T1020221.DataLayer\\SQLSever\\UserAccountRepository.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SV22T1020221.DataLayer\\SQLSever\\UserAccountRepository.cs",
+              "RelativeToolTip": "SV22T1020221.DataLayer\\SQLSever\\UserAccountRepository.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAcwDQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T10:54:07.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ChangePasswordVM.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\Shop_SolutionSV22T1020221.Model\\Account\\ChangePasswordVM.cs",
+              "RelativeDocumentMoniker": "Shop_SolutionSV22T1020221.Model\\Account\\ChangePasswordVM.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\Shop_SolutionSV22T1020221.Model\\Account\\ChangePasswordVM.cs",
+              "RelativeToolTip": "Shop_SolutionSV22T1020221.Model\\Account\\ChangePasswordVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T10:53:55.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WebSecurityModels.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\AppCodes\\WebSecurityModels.cs",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Admin\\AppCodes\\WebSecurityModels.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\AppCodes\\WebSecurityModels.cs",
+              "RelativeToolTip": "SolutionSV22T1020221.Admin\\AppCodes\\WebSecurityModels.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAIwG8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T10:53:32.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Admin\\Controllers\\AccountController.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "SolutionSV22T1020221.Admin\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAcwHwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T10:53:24.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Header.cshtml",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\Views\\Shared\\_Header.cshtml",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Admin\\Views\\Shared\\_Header.cshtml",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\Views\\Shared\\_Header.cshtml",
+              "RelativeToolTip": "SolutionSV22T1020221.Admin\\Views\\Shared\\_Header.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACQAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T10:52:34.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChangePassword.cshtml",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\Views\\Account\\ChangePassword.cshtml",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Admin\\Views\\Account\\ChangePassword.cshtml",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\Views\\Account\\ChangePassword.cshtml",
+              "RelativeToolTip": "SolutionSV22T1020221.Admin\\Views\\Account\\ChangePassword.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAcwDcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T10:52:26.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Shop\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Shop\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Shop\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "SolutionSV22T1020221.Shop\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAQwFEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T09:35:19.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Shop\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Shop\\Controllers\\OrderController.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Shop\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "SolutionSV22T1020221.Shop\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAwE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T09:30:48.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "OrderService.cs.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\Shop_SolutionSV22T1020221.BusinessLayer\\OrderService.cs.cs",
+              "RelativeDocumentMoniker": "Shop_SolutionSV22T1020221.BusinessLayer\\OrderService.cs.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\Shop_SolutionSV22T1020221.BusinessLayer\\OrderService.cs.cs",
+              "RelativeToolTip": "Shop_SolutionSV22T1020221.BusinessLayer\\OrderService.cs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T09:30:35.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\Shop_SolutionSV22T1020221.Model\\Sales\\CartItem.cs",
+              "RelativeDocumentMoniker": "Shop_SolutionSV22T1020221.Model\\Sales\\CartItem.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\Shop_SolutionSV22T1020221.Model\\Sales\\CartItem.cs",
+              "RelativeToolTip": "Shop_SolutionSV22T1020221.Model\\Sales\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T09:28:47.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Shop\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Shop\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Shop\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "SolutionSV22T1020221.Shop\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T09:12:56.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Shop\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Shop\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Shop\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "SolutionSV22T1020221.Shop\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T09:12:56.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Shop\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Shop\\Views\\_ViewStart.cshtml",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Shop\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "SolutionSV22T1020221.Shop\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T09:12:54.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Shop\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Shop\\Views\\_ViewImports.cshtml",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Shop\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "SolutionSV22T1020221.Shop\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T09:12:53.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Shop\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Shop\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Shop\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SolutionSV22T1020221.Shop\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAFAAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T09:12:45.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "SolutionSV22T1020221.Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T08:41:35.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ProductPhoto.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Model\\Catalog\\ProductPhoto.cs",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Model\\Catalog\\ProductPhoto.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Model\\Catalog\\ProductPhoto.cs",
+              "RelativeToolTip": "SolutionSV22T1020221.Model\\Catalog\\ProductPhoto.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAqwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T08:36:41.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ListPhotos.cshtml",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\Views\\Product\\ListPhotos.cshtml",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Admin\\Views\\Product\\ListPhotos.cshtml",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\Views\\Product\\ListPhotos.cshtml",
+              "RelativeToolTip": "SolutionSV22T1020221.Admin\\Views\\Product\\ListPhotos.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAUwDwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T08:33:09.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\Views\\Product\\Delete.cshtml",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Admin\\Views\\Product\\Delete.cshtml",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\Views\\Product\\Delete.cshtml",
+              "RelativeToolTip": "SolutionSV22T1020221.Admin\\Views\\Product\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T08:31:28.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CatalogDataservice.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SV22T1020221.BusinessLayer\\CatalogDataservice.cs",
+              "RelativeDocumentMoniker": "SV22T1020221.BusinessLayer\\CatalogDataservice.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SV22T1020221.BusinessLayer\\CatalogDataservice.cs",
+              "RelativeToolTip": "SV22T1020221.BusinessLayer\\CatalogDataservice.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAQwFMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T08:24:43.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "SolutionSV22T1020221.Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAPoAAAAAAAAAAAAAAPoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T08:24:19.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\Shop_SolutionSV22T1020221.DataLayer\\SQL\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Shop_SolutionSV22T1020221.DataLayer\\SQL\\ProductRepository.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\Shop_SolutionSV22T1020221.DataLayer\\SQL\\ProductRepository.cs",
+              "RelativeToolTip": "Shop_SolutionSV22T1020221.DataLayer\\SQL\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T08:24:14.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SV22T1020221.DataLayer\\SQLSever\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "SV22T1020221.DataLayer\\SQLSever\\ProductRepository.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SV22T1020221.DataLayer\\SQLSever\\ProductRepository.cs",
+              "RelativeToolTip": "SV22T1020221.DataLayer\\SQLSever\\ProductRepository.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAAAKUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T08:23:59.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SV22T1020221.DataLayer\\SQLSever\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "SV22T1020221.DataLayer\\SQLSever\\EmployeeRepository.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SV22T1020221.DataLayer\\SQLSever\\EmployeeRepository.cs",
+              "RelativeToolTip": "SV22T1020221.DataLayer\\SQLSever\\EmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T08:23:58.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SV22T1020221.DataLayer\\SQLSever\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "SV22T1020221.DataLayer\\SQLSever\\CustomerRepository.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SV22T1020221.DataLayer\\SQLSever\\CustomerRepository.cs",
+              "RelativeToolTip": "SV22T1020221.DataLayer\\SQLSever\\CustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T08:23:53.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SV22T1020221.DataLayer\\SQLSever\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "SV22T1020221.DataLayer\\SQLSever\\CategoryRepository.cs",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SV22T1020221.DataLayer\\SQLSever\\CategoryRepository.cs",
+              "RelativeToolTip": "SV22T1020221.DataLayer\\SQLSever\\CategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T08:23:56.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ListAttributes.cshtml",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\Views\\Product\\ListAttributes.cshtml",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Admin\\Views\\Product\\ListAttributes.cshtml",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\Views\\Product\\ListAttributes.cshtml",
+              "RelativeToolTip": "SolutionSV22T1020221.Admin\\Views\\Product\\ListAttributes.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAUwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T08:22:05.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EditAttribute.cshtml",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\Views\\Product\\EditAttribute.cshtml",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Admin\\Views\\Product\\EditAttribute.cshtml",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\Views\\Product\\EditAttribute.cshtml",
+              "RelativeToolTip": "SolutionSV22T1020221.Admin\\Views\\Product\\EditAttribute.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAUwD4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T08:21:13.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EditPhoto.cshtml",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\Views\\Product\\EditPhoto.cshtml",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Admin\\Views\\Product\\EditPhoto.cshtml",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\Views\\Product\\EditPhoto.cshtml",
+              "RelativeToolTip": "SolutionSV22T1020221.Admin\\Views\\Product\\EditPhoto.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEUAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T08:21:06.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SolutionSV22T1020221.Admin\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "E:\\VS_2022_CODE\\SolutionSV22T1020221\\SolutionSV22T1020221.Admin\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "SolutionSV22T1020221.Admin\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T08:12:09.522Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

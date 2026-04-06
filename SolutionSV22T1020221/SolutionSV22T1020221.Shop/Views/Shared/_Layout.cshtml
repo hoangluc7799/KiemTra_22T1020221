@@ -1,0 +1,159 @@
+﻿@using Microsoft.AspNetCore.Http
+@using System.Text.Json
+@using SolutionSV22T1020221.Model.Account
+@inject IHttpContextAccessor HttpContextAccessor
+
+@{
+    // 1. Lấy chuỗi JSON từ Session mang tên "UserSession"
+    var userJson = HttpContextAccessor.HttpContext?.Session.GetString("UserSession");
+    UserAccount? currentUser = null;
+
+    // 2. Nếu chuỗi không rỗng, chuyển nó thành Object UserAccount
+    if (!string.IsNullOrEmpty(userJson))
+    {
+        currentUser = JsonSerializer.Deserialize<UserAccount>(userJson);
+    }
+}
+@using SolutionSV22T1020221.BusinessLayer
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - SV Shop</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        .navbar-light .navbar-nav .nav-link {
+            color: rgba(0,0,0,0.8) !important;
+        }
+
+            .navbar-light .navbar-nav .nav-link:hover {
+                color: #0d6efd !important;
+            }
+
+        .navbar-brand {
+            color: #333 !important;
+        }
+
+        .dropdown-menu {
+            border-radius: 8px;
+            border: none;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        /* Giữ cho navbar linh hoạt */
+        .navbar-collapse {
+            display: flex !important;
+        }
+
+        .card-product:hover {
+            transform: translateY(-5px);
+            transition: 0.3s;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" asp-controller="Home" asp-action="Index">M-Shop</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" asp-controller="Home" asp-action="Index">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" asp-controller="Product" asp-action="Index">Product</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" asp-controller="Cart" asp-action="Index">Cart</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="catDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Category
+                        </a>
+                        <ul class="dropdown-menu shadow" aria-labelledby="catDropdown">
+                            @foreach (var c in ProductService.ListCategories())
+                            {
+                                <li>
+                                    <a class="dropdown-item" asp-controller="Product" asp-action="Index" asp-route-categoryId="@c.CategoryID">
+                                        <i class="fa-solid fa-microchip me-2"></i>@c.CategoryName
+                                    </a>
+                                </li>
+                            }
+                            <li><hr class="dropdown-divider"></li>
+                            <li>
+                                <a class="dropdown-item" asp-controller="Product" asp-action="Index">
+                                    <i class="fa-solid fa-list me-2"></i>All Categories
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                </ul>
+
+                <form class="d-flex mx-auto my-2 my-lg-0" style="width: 100%; max-width: 350px;" method="get" asp-controller="Product" asp-action="Index">
+                    <div class="input-group">
+                        <input class="form-control" type="search" name="searchValue" placeholder="Search product..." aria-label="Search">
+                        <button class="btn btn-outline-success" type="submit">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                </form>
+
+                <ul class="navbar-nav ms-auto">
+                    @if (currentUser != null)
+                    {
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle fw-bold text-primary" href="#" id="userDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="fa-regular fa-circle-user me-1"></i> Chào, @currentUser.FullName
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end shadow" aria-labelledby="userDropdown">
+                                <li><a class="dropdown-item" asp-controller="Account" asp-action="Index"><i class="fa-solid fa-address-card me-2"></i>Trang Cá Nhân</a></li>
+                                <li><a class="dropdown-item" asp-controller="Order" asp-action="History"><i class="fa-solid fa-clock-history me-2"></i>Lịch Sử Mua Hàng</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item text-danger" asp-controller="Account" asp-action="Logout"><i class="fa-solid fa-right-from-bracket me-2"></i>Đăng xuất</a></li>
+                            </ul>
+                        </li>
+                    }
+                    else
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link btn btn-outline-primary px-3 ms-lg-2" asp-controller="Account" asp-action="Login">
+                                <i class="fa-solid fa-right-to-bracket me-1"></i> Đăng nhập
+                            </a>
+                        </li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4" style="min-height: 80vh;">
+        @RenderBody()
+    </div>
+
+    <footer class="bg-white border-top py-4 mt-5 text-center">
+        <div class="container">
+            <p class="text-muted mb-0 fw-bold">SV22T1020221 - Dự án thực hành lập trình Web</p>
+            <small class="text-secondary">&copy; 2026 - Giao diện M-Shop Custom</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

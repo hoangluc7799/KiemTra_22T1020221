@@ -1,0 +1,53 @@
+﻿@model SolutionSV22T1020221.Models.Catalog.Product
+@{
+    ViewBag.Title = "Xóa mặt hàng";
+}
+
+@section PageToolBar {
+    @* Bỏ IF, hiện thẳng nút Xóa *@
+    <button type="submit" form="formDelete" class="btn btn-danger">
+        <i class="bi bi-trash me-1"></i> Xác nhận xóa ngay
+    </button>
+
+    <a href="~/Product" class="btn btn-secondary ms-1">
+        <i class="bi bi-arrow-left"></i> Quay lại
+    </a>
+}
+
+<div class="row justify-content-center">
+    <div class="col-12">
+        <div class="card card-danger card-outline">
+            <div class="card-header">
+                <h5 class="card-title mb-0 text-danger">
+                    <i class="bi bi-exclamation-triangle me-2"></i> Xác nhận xóa mặt hàng
+                </h5>
+            </div>
+
+            <div class="card-body">
+                <div class="alert alert-warning">
+                    Bạn có chắc chắn muốn xóa mặt hàng này? Hành động này không thể hoàn tác.
+                </div>
+
+                <form id="formDelete" action="~/Product/ConfirmDelete" method="post">
+                    <input type="hidden" name="ProductID" value="@Model.ProductID" />
+
+                    <div class="row">
+                        <div class="col-md-8">
+                            <dl class="row mb-0">
+                                <dt class="col-sm-4">Tên mặt hàng</dt>
+                                <dd class="col-sm-8 text-primary"><strong>@Model.ProductName</strong></dd>
+
+                                <dt class="col-sm-4">Giá bán</dt>
+                                <dd class="col-sm-8">@Model.Price.ToString("N0") đ</dd>
+                            </dl>
+                        </div>
+                        <div class="col-md-4 text-end">
+                            <img src="@(string.IsNullOrEmpty(Model.Photo) ? "/images/products/nophoto.png" : "/images/products/" + Model.Photo)"
+                                 class="img-fluid img-thumbnail" style="max-height: 150px;" />
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,60 @@
+﻿@model SolutionSV22T1020221.Models.Partner.Supplier
+@using SolutionSV22T1020221.Admin
+
+@section PageToolBar {
+    <button type="submit" form="formEdit" class="btn btn-primary">
+        <i class="bi bi-save"></i> Lưu dữ liệu
+    </button>
+    <a href="~/Supplier" class="btn btn-secondary ms-1">Quay lại</a>
+}
+
+<div class="card card-primary card-outline shadow-sm">
+    <div class="card-header">
+        <h5 class="card-title mb-0"><i class="bi bi-truck me-2"></i> @ViewBag.Title</h5>
+    </div>
+    <div class="card-body">
+        <form id="formEdit" method="post" action="~/Supplier/SaveData">
+            <input type="hidden" name="SupplierID" value="@Model.SupplierID" />
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Tên nhà cung cấp</label>
+                <input type="text" name="SupplierName" value="@Model.SupplierName" class="form-control" autofocus />
+                @Html.ValidationMessageFor(m => m.SupplierName, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label class="form-label fw-bold">Tên giao dịch</label>
+                    <input type="text" name="ContactName" value="@Model.ContactName" class="form-control" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label class="form-label fw-bold">Điện thoại</label>
+                    <input type="tel" name="Phone" value="@Model.Phone" class="form-control" />
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Email</label>
+                <input type="email" name="Email" value="@Model.Email" class="form-control" />
+                @Html.ValidationMessageFor(m => m.Email, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Địa chỉ</label>
+                <input type="text" name="Address" value="@Model.Address" class="form-control" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Tỉnh / Thành</label>
+                <select name="Province" class="form-select">
+                    <option value="">-- Chọn tỉnh / thành --</option>
+                    @foreach (var p in await SelectListHelper.Provinces())
+                    {
+                        <option value="@p.Value" selected="@(p.Value == Model.Province)">@p.Text</option>
+                    }
+                </select>
+                @Html.ValidationMessageFor(m => m.Province, "", new { @class = "text-danger" })
+            </div>
+        </form>
+    </div>
+</div>

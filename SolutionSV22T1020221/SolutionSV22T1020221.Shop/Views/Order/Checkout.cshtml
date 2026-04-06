@@ -1,0 +1,92 @@
+﻿@model IEnumerable<SolutionSV22T1020221.Model.Sales.CartItem>
+@{
+    ViewData["Title"] = "Xác nhận đặt hàng";
+    decimal totalAmount = Model?.Sum(x => x.TotalPrice) ?? 0;
+}
+
+<div class="container mt-5 mb-5">
+    <div class="row">
+        <div class="col-md-7">
+            <div class="card shadow-sm border-0">
+                <div class="card-header bg-white py-3">
+                    <h5 class="mb-0 fw-bold text-primary"><i class="fa-solid fa-truck-fast me-2"></i>THÔNG TIN GIAO HÀNG</h5>
+                </div>
+                <div class="card-body p-4">
+                    <form action="~/Order/PlaceOrder" method="post">
+                        <div class="mb-3">
+                            <label class="form-label fw-bold small">Họ tên người nhận</label>
+                            <input type="text" name="receiverName" class="form-control" placeholder="Nhập tên người nhận hàng" required>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold small">Số điện thoại</label>
+                                <input type="tel" name="receiverPhone" class="form-control" placeholder="Số điện thoại liên hệ" required>
+                            </div>
+                        </div>
+
+                        @* Sửa name thành viết thường để khớp hoàn toàn với tham số Controller *@
+                        <div class="mb-3">
+                            <label class="form-label fw-bold small">Địa chỉ nhận hàng (Số nhà, tên đường...)</label>
+                            <textarea name="deliveryAddress" class="form-control" rows="2" placeholder="Số nhà, tên đường, phường/xã..." required></textarea>
+                        </div>
+
+                        @* FIX: Thêm dấu < bị thiếu và đổi textarea thành input/select cho tỉnh thành *@
+                        <div class="mb-3">
+                            <label class="form-label fw-bold small">Tỉnh / Thành phố</label>
+                            <input type="text" name="deliveryProvince" class="form-control" placeholder="Tên tỉnh thành..." required>
+                        </div>
+
+                        <div class="d-grid gap-2 mt-4">
+                            <button type="submit" class="btn btn-danger btn-lg fw-bold shadow-sm rounded-pill">
+                                XÁC NHẬN ĐẶT HÀNG <i class="fa-solid fa-check-double ms-2"></i>
+                            </button>
+                            <a href="~/Cart" class="btn btn-link text-secondary text-decoration-none text-center">
+                                <i class="fa-solid fa-chevron-left me-1"></i> Quay lại giỏ hàng
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-5">
+            <div class="card shadow-sm border-0 bg-light">
+                <div class="card-header bg-light py-3">
+                    <h5 class="mb-0 fw-bold text-dark">ĐƠN HÀNG CỦA BẠN (@Model?.Count())</h5>
+                </div>
+                <div class="card-body p-0">
+                    <div class="list-group list-group-flush" style="max-height: 400px; overflow-y: auto;">
+                        @foreach (var item in Model!)
+                        {
+                            <div class="list-group-item bg-transparent d-flex align-items-center py-3">
+                                <img src="~/images/products/@(string.IsNullOrEmpty(item.Image) ? "no-image.png" : item.Image)"
+                                     class="rounded border me-3" style="width: 50px; height: 50px; object-fit: contain;">
+                                <div class="flex-grow-1">
+                                    <h6 class="mb-0 small fw-bold text-truncate" style="max-width: 200px;">@item.ProductName</h6>
+                                    <small class="text-muted">SL: @item.Quantity x @item.Price.ToString("N0") đ</small>
+                                </div>
+                                <span class="fw-bold small text-danger">@item.TotalPrice.ToString("N0") đ</span>
+                            </div>
+                        }
+                    </div>
+                </div>
+                <div class="card-footer bg-white p-4">
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>Tạm tính:</span>
+                        <span>@totalAmount.ToString("N0") đ</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>Phí vận chuyển:</span>
+                        <span class="text-success">Miễn phí</span>
+                    </div>
+                    <hr>
+                    <div class="d-flex justify-content-between">
+                        <h5 class="fw-bold">Tổng cộng:</h5>
+                        <h4 class="fw-bold text-danger">@totalAmount.ToString("N0") đ</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

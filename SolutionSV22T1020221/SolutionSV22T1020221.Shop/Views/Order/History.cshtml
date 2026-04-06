@@ -1,0 +1,88 @@
+﻿@model IEnumerable<SolutionSV22T1020221.Model.Sales.Order>
+@{
+    ViewData["Title"] = "Lịch sử mua hàng";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h3 class="fw-bold text-primary">
+            <i class="fa-solid fa-clock-rotate-left me-2"></i>LỊCH SỬ MUA HÀNG
+        </h3>
+        <a href="~/Product" class="btn btn-outline-primary btn-sm">Tiếp tục mua sắm</a>
+    </div>
+
+    @if (Model != null && Model.Any())
+    {
+        <div class="table-responsive shadow-sm rounded">
+            <table class="table table-hover align-middle bg-white">
+                <thead class="table-light">
+                    <tr>
+                        <th>Mã đơn hàng</th>
+                        <th>Ngày đặt</th>
+                        <th>Người nhận</th>
+                        <th>Trạng thái</th>
+                        <th class="text-end">Hành động</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td><span class="fw-bold">#ORD-@item.OrderID.ToString("D5")</span></td>
+                            <td>@item.OrderTime.ToString("dd/MM/yyyy HH:mm")</td>
+                            <td>
+                                <div class="small">
+                                    @* Hiển thị địa chỉ và tỉnh thành từ CSDL mới *@
+                                    <strong>Địa chỉ: @item.DeliveryAddress</strong><br />
+                                    <span class="text-muted">Tỉnh/TP: @item.DeliveryProvince</span>
+                                </div>
+                            </td>
+                            <td>
+                                @switch (item.Status)
+                                {
+                                    case 1:
+                                        <span class="badge bg-warning text-dark">Vừa đặt (Chờ duyệt)</span>
+                                        break;
+                                    case 2:
+
+                                        <span class="badge bg-info">Đã duyệt</span>
+                                        break;
+                                    case 3:
+
+                                        <span class="badge bg-success">Đang Giao</span>
+                                        break;
+                                    case 4:
+
+                                        <span class="badge bg-danger">Đã Hoàn Thành</span>
+                                        break;
+
+                                    case -1:
+
+                                        <span class="badge bg-danger">Đã Hủy</span>
+                                        break;
+                                    default:
+
+                                        <span class="badge bg-secondary">Không xác định</span>
+                                        break;
+                                }
+                            </td>
+                            <td class="text-end">
+                                <a href="~/Order/Details/@item.OrderID" class="btn btn-sm btn-info text-white">
+                                    <i class="fa-solid fa-eye"></i> Chi tiết
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+    else
+    {
+        <div class="text-center py-5 border rounded bg-light">
+            <i class="fa-solid fa-box-open fa-3x text-muted mb-3"></i>
+            <p class="fs-5 text-secondary">Bạn chưa có đơn hàng nào trong lịch sử.</p>
+            <a href="~/Product" class="btn btn-primary mt-2">Mua sắm ngay</a>
+        </div>
+    }
+</div>

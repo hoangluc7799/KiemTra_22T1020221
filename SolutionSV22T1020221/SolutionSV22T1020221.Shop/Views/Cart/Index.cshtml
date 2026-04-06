@@ -1,0 +1,82 @@
+﻿@model IEnumerable<SolutionSV22T1020221.Model.Sales.CartItem>
+@{
+    ViewData["Title"] = "Giỏ hàng của bạn";
+}
+
+<div class="container mt-5">
+    <h2 class="mb-4 fw-bold text-success"><i class="fa-solid fa-cart-shopping me-2"></i>GIỎ HÀNG</h2>
+
+    @if (Model != null && Model.Any())
+    {
+        <div class="table-responsive shadow-sm rounded">
+            <table class="table table-hover align-middle bg-white">
+                <thead class="table-light">
+                    <tr>
+                        <th>Sản phẩm</th>
+                        <th>Giá</th>
+                        <th style="width: 150px;">Số lượng</th>
+                        <th>Thành tiền</th>
+                        <th class="text-center">Xóa</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>
+                                <div class="d-flex align-items-center">
+                                    <img src="~/images/products/@(string.IsNullOrEmpty(item.Image) ? "nophoto.png" : item.Image)"
+                                         class="rounded me-3" style="width: 60px; height: 60px; object-fit: contain;">
+                                    <span class="fw-bold">@item.ProductName</span>
+                                </div>
+                            </td>
+                            <td>@item.Price.ToString("N0") đ</td>
+                            <td>
+                                <form asp-action="UpdateQuantity" method="post" class="d-flex">
+                                    <input type="hidden" name="id" value="@item.ProductID" />
+                                    <input type="number" name="quantity" value="@item.Quantity"
+                                           class="form-control form-control-sm text-center me-2" min="1" onchange="this.form.submit()">
+                                </form>
+                            </td>
+                            <td class="fw-bold text-danger">@item.TotalPrice.ToString("N0") đ</td>
+                            <td class="text-center">
+                                <a asp-action="Remove" asp-route-id="@item.ProductID" class="btn btn-outline-danger btn-sm"
+                                   onclick="return confirm('Xóa sản phẩm này khỏi giỏ hàng?')">
+                                    <i class="fa-solid fa-trash-can"></i>
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+
+        <div class="row mt-4 align-items-center">
+            <div class="col-md-6 d-flex gap-2">
+                <a href="~/Product" class="btn btn-outline-secondary rounded-pill">
+                    <i class="fa-solid fa-arrow-left me-1"></i> Tiếp tục mua hàng
+                </a>
+
+                <a asp-action="Clear" class="btn btn-outline-danger rounded-pill"
+                   onclick="return confirm('Bạn có chắc chắn muốn xóa toàn bộ sản phẩm trong giỏ hàng?')">
+                    <i class="fa-solid fa-box-archive me-1"></i> Xóa sạch giỏ hàng
+                </a>
+            </div>
+            <div class="col-md-6 text-end">
+                <h4 class="mb-3">Tổng cộng: <span class="text-danger fw-bold">@Model.Sum(x => x.TotalPrice).ToString("N0") đ</span></h4>
+                <a href="~/Order/Checkout" class="btn btn-success btn-lg px-5 fw-bold shadow rounded-pill">
+                    ĐẶT MUA HÀNG <i class="fa-solid fa-chevron-right ms-2"></i>
+                </a>
+            </div>
+        </div>
+    }
+    else
+    {
+        <div class="text-center py-5">
+            <i class="fa-solid fa-cart-arrow-down fa-4x text-muted mb-3"></i>
+            <h3>Giỏ hàng đang trống!</h3>
+            <p class="text-secondary">Hãy chọn sản phẩm bạn yêu thích và quay lại đây nhé.</p>
+            <a href="~/Product" class="btn btn-primary px-4 mt-2 rounded-pill">ĐI MUA SẮM NGAY</a>
+        </div>
+    }
+</div>

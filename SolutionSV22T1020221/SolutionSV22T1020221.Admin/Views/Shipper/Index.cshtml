@@ -1,0 +1,135 @@
+﻿@model SolutionSV22T1020221.Models.Common.PagedResult<SolutionSV22T1020221.Models.Partner.Shipper>
+@{
+    ViewBag.Title = "Quản lý Người giao hàng";
+}
+
+@section PageToolBar {
+    <a href="~/Shipper/Create" class="btn btn-primary">
+        <i class="bi bi-plus-circle me-1"></i> Bổ sung
+    </a>
+}
+
+<div class="card mb-3">
+    <div class="card-body">
+        @* Form tìm kiếm cần dùng phương thức GET để đồng bộ với URL *@
+        <form id="formSearch" action="~/Shipper/Index" method="get">
+            <div class="input-group">
+                <input type="text" name="searchValue"
+                       class="form-control"
+                       placeholder="Tên người giao hàng..." 
+                       value="@ViewBag.SearchValue" autofocus />
+                <button type="submit" class="btn btn-info d-flex align-items-center">
+                    <i class="bi bi-search me-1"></i> Tìm kiếm
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="mb-2 text-muted">
+    Danh sách này có <strong>@Model.RowCount</strong> người giao hàng
+</div>
+
+<div class="card">
+    <div class="card-body p-1">
+        <table class="table table-bordered table-hover mb-0">
+            <thead class="table-secondary">
+                <tr>
+                    <th>Tên người giao hàng</th>
+                    <th>Điện thoại</th>
+                    <th class="text-center" style="width:100px;">Thao tác</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model.DataItems.Any())
+                {
+                    @foreach (var item in Model.DataItems)
+                    {
+                        <tr>
+                            <td>@item.ShipperName</td>
+                            <td>@item.Phone</td>
+                            <td class="text-center text-nowrap">
+                                @* Đính kèm thêm page và searchValue vào đường dẫn *@
+                                <a href="~/Shipper/Edit/@item.ShipperID?page=@Model.Page&searchValue=@ViewBag.SearchValue" class="btn btn-sm btn-primary">
+                                    <i class="bi bi-pencil"></i>
+                                </a>
+                                <a href="~/Shipper/Delete/@item.ShipperID?page=@Model.Page&searchValue=@ViewBag.SearchValue" class="btn btn-sm btn-danger">
+                                    <i class="bi bi-trash"></i>
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="3" class="text-center text-danger">Không tìm thấy dữ liệu</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    @* Hiển thị phân trang cơ bản *@
+    @* Hiển thị phân trang thông minh có dấu ... *@
+    @if (Model.PageCount > 1)
+    {
+        <div class="card-footer">
+            <ul class="pagination pagination-sm justify-content-center mb-0">
+                @* Nút về trang đầu *@
+                <li class="page-item @(Model.Page <= 1 ? "disabled" : "")">
+                    <a class="page-link" href="~/Shipper/Index?page=1&searchValue=@ViewBag.SearchValue">
+                        <i class="bi bi-chevron-double-left"></i>
+                    </a>
+                </li>
+
+                @* Nút trang trước *@
+                <li class="page-item @(Model.Page <= 1 ? "disabled" : "")">
+                    <a class="page-link" href="~/Shipper/Index?page=@(Model.Page - 1)&searchValue=@ViewBag.SearchValue">Trước</a>
+                </li>
+
+                @{
+                    int delta = 2; // Số trang hiển thị quanh trang hiện tại
+                    int startPage = Math.Max(1, Model.Page - delta);
+                    int endPage = Math.Min(Model.PageCount, Model.Page + delta);
+
+                    // Đảm bảo luôn hiển thị khoảng 5 nút nếu tổng số trang cho phép
+                    if (endPage - startPage < 4)
+                    {
+                        if (startPage == 1) endPage = Math.Min(Model.PageCount, startPage + 4);
+                        else if (endPage == Model.PageCount) startPage = Math.Max(1, endPage - 4);
+                    }
+                }
+
+                @if (startPage > 1)
+                {
+                    <li class="page-item disabled"><span class="page-link">...</span></li>
+                }
+
+                @for (int p = startPage; p <= endPage; p++)
+                {
+                    <li class="page-item @(p == Model.Page ? "active" : "")">
+                        <a class="page-link" href="~/Shipper/Index?page=@p&searchValue=@ViewBag.SearchValue">@p</a>
+                    </li>
+                }
+
+                @if (endPage < Model.PageCount)
+                {
+                    <li class="page-item disabled"><span class="page-link">...</span></li>
+                }
+
+                @* Nút trang sau *@
+                <li class="page-item @(Model.Page >= Model.PageCount ? "disabled" : "")">
+                    <a class="page-link" href="~/Shipper/Index?page=@(Model.Page + 1)&searchValue=@ViewBag.SearchValue">Sau</a>
+                </li>
+
+                @* Nút về trang cuối *@
+                <li class="page-item @(Model.Page >= Model.PageCount ? "disabled" : "")">
+                    <a class="page-link" href="~/Shipper/Index?page=@Model.PageCount&searchValue=@ViewBag.SearchValue">
+                        <i class="bi bi-chevron-double-right"></i>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    }
+</div>

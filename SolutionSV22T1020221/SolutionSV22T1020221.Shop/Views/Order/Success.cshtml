@@ -1,0 +1,33 @@
+﻿@model int
+@{
+    ViewData["Title"] = "Đặt hàng thành công";
+}
+
+<div class="container mt-5 mb-5 text-center">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow border-0 p-5">
+                <div class="mb-4">
+                    <i class="fa-solid fa-circle-check text-success fa-5x"></i>
+                </div>
+                <h2 class="fw-bold text-success">ĐẶT HÀNG THÀNH CÔNG!</h2>
+                <p class="text-secondary mt-3">
+                    Cảm ơn bạn đã tin tưởng mua sắm. Đơn hàng của bạn đang được hệ thống xử lý.
+                </p>
+                <div class="alert alert-light border mt-3">
+                    <span class="text-muted">Mã đơn hàng của bạn:</span>
+                    <strong class="text-primary">#ORD-@Model.ToString("D5")</strong>
+                </div>
+
+                <div class="d-grid gap-2 mt-4">
+                    <a href="~/Order/History" class="btn btn-primary btn-lg rounded-pill shadow-sm">
+                        <i class="fa-solid fa-clock-rotate-left me-2"></i>Xem lịch sử mua hàng
+                    </a>
+                    <a href="~/Product" class="btn btn-outline-secondary rounded-pill">
+                        Tiếp tục mua sắm
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

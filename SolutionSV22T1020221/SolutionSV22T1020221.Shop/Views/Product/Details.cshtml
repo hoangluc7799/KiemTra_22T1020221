@@ -1,0 +1,76 @@
+﻿@model SolutionSV22T1020221.Model.Catalog.Product
+@{
+    ViewData["Title"] = Model.ProductName;
+}
+
+<div class="container mt-5">
+    <div class="row bg-white p-4 shadow-sm rounded-4">
+        <div class="col-md-6 text-center border-end">
+            <img src="~/images/products/@Model.Image"
+                 class="img-fluid rounded-3 mb-3"
+                 alt="@Model.ProductName"
+                 style="max-height: 450px; object-fit: contain;"
+                 onerror="this.src='https://placehold.co/600x400?text=San+Pham+Chua+Co+Anh'">
+        </div>
+
+        <div class="col-md-6 ps-md-5">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a asp-action="Index">Sản phẩm</a></li>
+                    <li class="breadcrumb-item active text-truncate" style="max-width: 200px;">@Model.ProductName</li>
+                </ol>
+            </nav>
+
+            <h1 class="fw-bold mb-3">@Model.ProductName</h1>
+
+            <div class="mb-4">
+                <span class="text-muted text-decoration-line-through me-2 small">@( (Model.Price * 1.1m).ToString("N0") ) VNĐ</span>
+                <h2 class="text-danger fw-bold d-inline">@Model.Price.ToString("N0") VNĐ</h2>
+            </div>
+
+            <div class="p-3 bg-light rounded-3 mb-4">
+                <h6 class="fw-bold"><i class="fa-solid fa-circle-info me-2 text-primary"></i>Mô tả ngắn:</h6>
+                <p class="mb-0 text-secondary">
+                    @Html.Raw(Model.Description?.Replace("\n", "<br/>"))
+                </p>
+            </div>
+
+            <form action="~/Cart/AddToCart" method="post">
+                <input type="hidden" name="id" value="@Model.ProductID" />
+
+                <div class="d-flex align-items-center gap-3 mb-4">
+                    <div class="input-group" style="width: 140px;">
+                        <button class="btn btn-outline-secondary" type="button"
+                                onclick="this.parentNode.querySelector('input').stepDown()">
+                            -
+                        </button>
+
+                        <input type="number" name="quantity" class="form-control text-center" value="1" min="1">
+
+                        <button class="btn btn-outline-secondary" type="button"
+                                onclick="this.parentNode.querySelector('input').stepUp()">
+                            +
+                        </button>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-lg flex-grow-1 shadow-sm">
+                        <i class="fa-solid fa-cart-plus me-2"></i>Thêm vào giỏ
+                    </button>
+                </div>
+            </form>
+
+            <div class="row g-3">
+                <div class="col-6">
+                    <div class="d-flex align-items-center text-success small">
+                        <i class="fa-solid fa-check-circle me-2"></i> Bảo hành 12 tháng
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="d-flex align-items-center text-success small">
+                        <i class="fa-solid fa-truck me-2"></i> Giao nhanh 24h
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

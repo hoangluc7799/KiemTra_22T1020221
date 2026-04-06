@@ -1,0 +1,17 @@
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.BusinessLayer\obj\Debug\net8.0\Shop_SolutionSV22T1020221.BusinessLayer.csproj.AssemblyReference.cache
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.BusinessLayer\obj\Debug\net8.0\Shop_SolutionSV22T1020221.BusinessLayer.GeneratedMSBuildEditorConfig.editorconfig
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.BusinessLayer\obj\Debug\net8.0\Shop_SolutionSV22T1020221.BusinessLayer.AssemblyInfoInputs.cache
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.BusinessLayer\obj\Debug\net8.0\Shop_SolutionSV22T1020221.BusinessLayer.AssemblyInfo.cs
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.BusinessLayer\obj\Debug\net8.0\Shop_SolutionSV22T1020221.BusinessLayer.csproj.CoreCompileInputs.cache
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.BusinessLayer\bin\Debug\net8.0\Shop_SolutionSV22T1020221.BusinessLayer.deps.json
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.BusinessLayer\bin\Debug\net8.0\Shop_SolutionSV22T1020221.BusinessLayer.dll
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.BusinessLayer\bin\Debug\net8.0\Shop_SolutionSV22T1020221.BusinessLayer.pdb
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.BusinessLayer\bin\Debug\net8.0\Shop_SolutionSV22T1020221.DataLayer.dll
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.BusinessLayer\bin\Debug\net8.0\Shop_SolutionSV22T1020221.Model.dll
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.BusinessLayer\bin\Debug\net8.0\Shop_SolutionSV22T1020221.DataLayer.pdb
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.BusinessLayer\bin\Debug\net8.0\Shop_SolutionSV22T1020221.Model.pdb
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.BusinessLayer\obj\Debug\net8.0\Shop_Sol.E475D884.Up2Date
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.BusinessLayer\obj\Debug\net8.0\Shop_SolutionSV22T1020221.BusinessLayer.dll
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.BusinessLayer\obj\Debug\net8.0\refint\Shop_SolutionSV22T1020221.BusinessLayer.dll
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.BusinessLayer\obj\Debug\net8.0\Shop_SolutionSV22T1020221.BusinessLayer.pdb
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.BusinessLayer\obj\Debug\net8.0\ref\Shop_SolutionSV22T1020221.BusinessLayer.dll

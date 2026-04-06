@@ -1,0 +1,15 @@
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.DataLayer\obj\Debug\net8.0\Shop_SolutionSV22T1020221.DataLayer.csproj.AssemblyReference.cache
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.DataLayer\obj\Debug\net8.0\Shop_SolutionSV22T1020221.DataLayer.GeneratedMSBuildEditorConfig.editorconfig
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.DataLayer\obj\Debug\net8.0\Shop_SolutionSV22T1020221.DataLayer.AssemblyInfoInputs.cache
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.DataLayer\obj\Debug\net8.0\Shop_SolutionSV22T1020221.DataLayer.AssemblyInfo.cs
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.DataLayer\obj\Debug\net8.0\Shop_SolutionSV22T1020221.DataLayer.csproj.CoreCompileInputs.cache
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.DataLayer\bin\Debug\net8.0\Shop_SolutionSV22T1020221.DataLayer.deps.json
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.DataLayer\bin\Debug\net8.0\Shop_SolutionSV22T1020221.DataLayer.dll
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.DataLayer\bin\Debug\net8.0\Shop_SolutionSV22T1020221.DataLayer.pdb
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.DataLayer\bin\Debug\net8.0\Shop_SolutionSV22T1020221.Model.dll
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.DataLayer\bin\Debug\net8.0\Shop_SolutionSV22T1020221.Model.pdb
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.DataLayer\obj\Debug\net8.0\Shop_Sol.FB8746DA.Up2Date
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.DataLayer\obj\Debug\net8.0\Shop_SolutionSV22T1020221.DataLayer.dll
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.DataLayer\obj\Debug\net8.0\refint\Shop_SolutionSV22T1020221.DataLayer.dll
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.DataLayer\obj\Debug\net8.0\Shop_SolutionSV22T1020221.DataLayer.pdb
+E:\VS_2022_CODE\SolutionSV22T1020221\Shop_SolutionSV22T1020221.DataLayer\obj\Debug\net8.0\ref\Shop_SolutionSV22T1020221.DataLayer.dll

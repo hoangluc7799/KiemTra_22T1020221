@@ -1,0 +1,12 @@
+E:\VS_2022_CODE\SolutionSV22T1020221\SolutionSV22T1020221.Model\bin\Debug\net8.0\SolutionSV22T1020221.Model.deps.json
+E:\VS_2022_CODE\SolutionSV22T1020221\SolutionSV22T1020221.Model\bin\Debug\net8.0\SolutionSV22T1020221.Model.dll
+E:\VS_2022_CODE\SolutionSV22T1020221\SolutionSV22T1020221.Model\bin\Debug\net8.0\SolutionSV22T1020221.Model.pdb
+E:\VS_2022_CODE\SolutionSV22T1020221\SolutionSV22T1020221.Model\obj\Debug\net8.0\SolutionSV22T1020221.Model.GeneratedMSBuildEditorConfig.editorconfig
+E:\VS_2022_CODE\SolutionSV22T1020221\SolutionSV22T1020221.Model\obj\Debug\net8.0\SolutionSV22T1020221.Model.AssemblyInfoInputs.cache
+E:\VS_2022_CODE\SolutionSV22T1020221\SolutionSV22T1020221.Model\obj\Debug\net8.0\SolutionSV22T1020221.Model.AssemblyInfo.cs
+E:\VS_2022_CODE\SolutionSV22T1020221\SolutionSV22T1020221.Model\obj\Debug\net8.0\SolutionSV22T1020221.Model.csproj.CoreCompileInputs.cache
+E:\VS_2022_CODE\SolutionSV22T1020221\SolutionSV22T1020221.Model\obj\Debug\net8.0\SolutionSV22T1020221.Model.dll
+E:\VS_2022_CODE\SolutionSV22T1020221\SolutionSV22T1020221.Model\obj\Debug\net8.0\refint\SolutionSV22T1020221.Model.dll
+E:\VS_2022_CODE\SolutionSV22T1020221\SolutionSV22T1020221.Model\obj\Debug\net8.0\SolutionSV22T1020221.Model.pdb
+E:\VS_2022_CODE\SolutionSV22T1020221\SolutionSV22T1020221.Model\obj\Debug\net8.0\ref\SolutionSV22T1020221.Model.dll
+E:\VS_2022_CODE\SolutionSV22T1020221\SolutionSV22T1020221.Model\obj\Debug\net8.0\SolutionSV22T1020221.Model.csproj.AssemblyReference.cache

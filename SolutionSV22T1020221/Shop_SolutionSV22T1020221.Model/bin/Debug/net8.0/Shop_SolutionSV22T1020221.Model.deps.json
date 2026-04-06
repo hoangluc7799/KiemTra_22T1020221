@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Shop_SolutionSV22T1020221.Model/1.0.0": {
+        "runtime": {
+          "Shop_SolutionSV22T1020221.Model.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Shop_SolutionSV22T1020221.Model/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

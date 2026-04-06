@@ -1,0 +1,41 @@
+﻿@model SolutionSV22T1020221.Models.Common.PagedResult<SolutionSV22T1020221.Models.Catalog.Product>
+@{
+    Layout = null;
+}
+
+@if (Model.DataItems != null && Model.DataItems.Any())
+{
+    @foreach (var item in Model.DataItems)
+    {
+        <div class="row align-items-center mb-2 pb-2 border-bottom" style="height: 110px;">
+            @* Cố định chiều cao để đều nhau *@
+            <div class="col-3 text-center">
+                <img src="~/images/products/nophoto.png""
+                     class="rounded img-thumbnail"
+                     style="height: 70px; width: 70px; object-fit: cover;" /> @* Fix kích thước ảnh *@
+            </div>
+            <div class="col-9">
+                <div class="fw-bold text-primary text-truncate" title="@item.ProductName">@item.ProductName</div> 
+                <div class="small text-muted mb-1">
+                    Giá: <span class="text-danger fw-bold">@item.Price.ToString("N0")</span>
+                </div>
+
+                <form action="~/Order/AddCartItem" method="post" onsubmit="return addCartItem(event, this)">
+                    <input type="hidden" name="ProductID" value="@item.ProductID" />
+                    <input type="hidden" name="SalePrice" value="@item.Price" />
+
+                    <div class="input-group input-group-sm" style="max-width: 130px;">
+                        <input type="number" name="Quantity" value="1" min="1" class="form-control form-control-sm" />
+                        <button class="btn btn-primary btn-sm" type="submit">
+                            <i class="bi bi-cart-plus"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    }
+}
+else
+{
+    <div class="alert alert-light text-center">Không tìm thấy sản phẩm nào.</div>
+}

@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Shop_SolutionSV22T1020221.DataLayer\Shop_SolutionSV22T1020221.DataLayer.csproj" />
+    <ProjectReference Include="..\Shop_SolutionSV22T1020221.Model\Shop_SolutionSV22T1020221.Model.csproj" />
+  </ItemGroup>
+
+</Project>

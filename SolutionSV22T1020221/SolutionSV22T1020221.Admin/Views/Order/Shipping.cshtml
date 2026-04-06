@@ -1,0 +1,38 @@
+﻿@model IEnumerable<SolutionSV22T1020221.Models.Partner.Shipper>
+@{
+    Layout = null;
+}
+
+<div class="modal-header text-bg-info">
+    <strong class="modal-title">Chọn người giao hàng</strong>
+    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+
+<div class="modal-body">
+    <form id="formShipping">
+        <input type="hidden" name="id" value="@ViewBag.OrderID" />
+        <div class="row">
+            <div class="col-12">
+                <label class="form-label">Người giao hàng</label>
+                <select class="form-select" name="shipperID" id="shipperID">
+                    <option value="0">-- Chọn người giao hàng ---</option>
+                    @if (Model != null)
+                    {
+                        foreach (var item in Model)
+                        {
+                            <option value="@item.ShipperID">@item.ShipperName</option>
+                        }
+                    }
+                </select>
+            </div>
+        </div>
+    </form>
+</div>
+
+<div class="modal-footer">
+    @* QUAN TRỌNG: Đã xóa data-bs-dismiss="modal" để JS xử lý *@
+    <button type="button" class="btn btn-primary" id="btnDoShipping" onclick="doShipping(event)">
+        <i class="bi bi-bicycle"></i> Xác nhận giao hàng
+    </button>
+    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+</div>

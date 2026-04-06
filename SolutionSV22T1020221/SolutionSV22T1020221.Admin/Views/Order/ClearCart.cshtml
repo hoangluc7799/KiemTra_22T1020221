@@ -1,0 +1,17 @@
+﻿@{
+    Layout = null;
+}
+<div class="modal-header text-bg-danger">
+    <strong class="modal-title">Xác nhận xóa</strong>
+    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body">
+    <p>Bạn có chắc chắn muốn dọn trống toàn bộ giỏ hàng không?</p>
+</div>
+<div class="modal-footer">
+    @* Khi nhấn nút này, nó mới chạy hàm AJAX để xóa *@
+    <button type="button" class="btn btn-danger" data-bs-dismiss="modal" onclick="doClearCart()">
+        <i class="bi bi-check"></i> Chấp nhận
+    </button>
+    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button>
+</div>

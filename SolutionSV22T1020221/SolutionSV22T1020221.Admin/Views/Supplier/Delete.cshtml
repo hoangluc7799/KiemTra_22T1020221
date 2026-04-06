@@ -1,0 +1,37 @@
+﻿@model SolutionSV22T1020221.Models.Partner.Supplier
+
+@section PageToolBar {
+    @if (ViewBag.AllowDelete == true)
+    {
+        <button type="submit" form="formDelete" class="btn btn-danger"><i class="bi bi-trash"></i> Xóa</button>
+    }
+    <a href="~/Supplier" class="btn btn-secondary ms-1">Quay lại</a>
+}
+
+<div class="card card-danger card-outline shadow-sm">
+    <div class="card-header">
+        <h5 class="card-title mb-0 text-danger fw-bold"><i class="bi bi-exclamation-triangle me-2"></i> Xác nhận xóa</h5>
+    </div>
+    <div class="card-body">
+        <form id="formDelete" method="post" action="~/Supplier/DeleteData/@Model.SupplierID">
+            @if (ViewBag.AllowDelete == true)
+            {
+                <div class="alert alert-warning">Bạn có chắc muốn xóa nhà cung cấp này?</div>
+            }
+            else
+            {
+                <div class="alert alert-danger">Không thể xóa vì nhà cung cấp này đang có mặt hàng liên quan!</div>
+            }
+            <dl class="row">
+                <dt class="col-sm-4">Tên nhà cung cấp</dt>
+                <dd class="col-sm-8">@Model.SupplierName</dd>
+                <dt class="col-sm-4">Liên hệ</dt>
+                <dd class="col-sm-8">@Model.ContactName</dd>
+                <dt class="col-sm-4">Điện thoại</dt>
+                <dd class="col-sm-8">@Model.Phone</dd>
+                <dt class="col-sm-4">Địa chỉ</dt>
+                <dd class="col-sm-8">@Model.Address, @Model.Province</dd>
+            </dl>
+        </form>
+    </div>
+</div>
